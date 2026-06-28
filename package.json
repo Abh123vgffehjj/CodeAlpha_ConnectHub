@@ -1,0 +1,15 @@
+{
+  "name": "rtc-collab-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Real-Time Communication & Collaboration Web Application (Video, Chat, Whiteboard, File Sharing) — Software Engineering Internship Project",
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install:all": "npm run install:server && npm run install:client",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build"
+  },
+  "license": "MIT"
+}

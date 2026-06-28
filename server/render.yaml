@@ -1,0 +1,23 @@
+{
+  "$schema": "https://render.com/schema/render.yaml.json",
+  "services": [
+    {
+      "type": "web",
+      "name": "rtc-collab-server",
+      "runtime": "node",
+      "rootDir": "server",
+      "buildCommand": "npm install",
+      "startCommand": "npm start",
+      "healthCheckPath": "/api/health",
+      "envVars": [
+        { "key": "NODE_ENV", "value": "production" },
+        { "key": "PORT", "value": "10000" },
+        { "key": "MONGO_URI", "sync": false },
+        { "key": "JWT_SECRET", "sync": false },
+        { "key": "JWT_EXPIRES_IN", "value": "7d" },
+        { "key": "CLIENT_URL", "sync": false },
+        { "key": "MAX_FILE_SIZE", "value": "10485760" }
+      ]
+    }
+  ]
+}
